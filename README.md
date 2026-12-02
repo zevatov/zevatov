@@ -77,6 +77,20 @@
       <p><code>v0.6.18 Latest</code> • <a href="https://github.com/zevatov/DuckMD/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/DuckMD">Repository →</a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/zevatov/M-tovik">M-tovik — Silent Trackpad Virtual Keyboard</a></h3>
+      <p><b>Native macOS menu bar utility turning the MacBook Trackpad or Magic Trackpad into a silent virtual keyboard & Split-Zone mouse.</b> Zero-keyboard corner/4-finger toggle, 1:1 resizable Glass HUD, 2D Bayesian EN/RU tap correction, CoreML swipe decoding, and 100% offline Unicode injection.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Swift_5.9-F05138?style=flat-square&logo=swift&logoColor=white" />
+        <img src="https://img.shields.io/badge/Apple_Silicon-000000?style=flat-square&logo=apple&logoColor=white" />
+        <img src="https://img.shields.io/badge/macOS_Sequoia-000000?style=flat-square&logo=apple&logoColor=white" />
+        <img src="https://img.shields.io/badge/120Hz_Multitouch-22C55E?style=flat-square" />
+        <img src="https://img.shields.io/badge/CoreML-412991?style=flat-square" />
+      </p>
+      <p><code>v1.0.1 Latest</code> • <a href="https://github.com/zevatov/M-tovik/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/M-tovik">Repository →</a></p>
+    </td>
+  </tr>
 </table>
 
 ---
