@@ -56,14 +56,14 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/ReTypeR">ReTypeR — Smart Layout Auto-Switcher</a></h3>
-      <p><b>Native macOS menu bar utility for smart keyboard layout conversion.</b> Instant text correction (QWERTY ↔ ЙЦУКЕН) with zero cloud dependencies, phonotactic cluster filters, and n-gram scoring.</p>
+      <p><b>Native macOS menu bar utility for smart keyboard layout conversion.</b> Offline QWERTY ↔ ЙЦУКЕН correction via 104k+ RU/EN frequency dictionaries, char-bigram &amp; phonotactic scoring, and race-free Accessibility injection.</p>
       <p>
         <img src="https://img.shields.io/badge/SwiftUI-0071E3?style=flat-square&logo=swift&logoColor=white" />
-        <img src="https://img.shields.io/badge/Apple_Silicon-000000?style=flat-square&logo=apple&logoColor=white" />
-        <img src="https://img.shields.io/badge/macOS_Sequoia-000000?style=flat-square&logo=apple&logoColor=white" />
+        <img src="https://img.shields.io/badge/Universal_macOS-000000?style=flat-square&logo=apple&logoColor=white" />
+        <img src="https://img.shields.io/badge/macOS_15%2B-000000?style=flat-square&logo=apple&logoColor=white" />
         <img src="https://img.shields.io/badge/AppKit-5856D6?style=flat-square&logo=apple&logoColor=white" />
       </p>
-      <p><code>v1.3.5 Latest</code> • <a href="https://github.com/zevatov/ReTypeR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/ReTypeR">Repository →</a></p>
+      <p><code>v1.4.0 Latest</code> • <a href="https://github.com/zevatov/ReTypeR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/ReTypeR">Repository →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/DuckMD">DuckMD — Ultra-Fast Markdown Workspace</a></h3>
