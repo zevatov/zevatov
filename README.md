@@ -137,9 +137,8 @@ Architecture       │ Content-Defined Chunking • Async Streaming • MCP Serv
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=zevatov&theme=github-dark-blue&hide_border=true&background=0d1117" height="160" alt="GitHub Streak" />
-  <br/><br/>
-  <img src="https://ghchart.rshah.org/58a6ff/zevatov" alt="GitHub Contributions Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zevatov&theme=github_dark" height="165" alt="Stanislav's Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zevatov&theme=github_dark" height="165" alt="Top Languages by Commit" />
 </div>
 
 ---
