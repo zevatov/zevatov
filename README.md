@@ -78,7 +78,7 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/M-tovik">M-tovik — Silent Trackpad Virtual Keyboard</a></h3>
       <p><b>Native macOS menu bar utility turning the MacBook Trackpad or Magic Trackpad into a silent virtual keyboard & Split-Zone mouse.</b> Zero-keyboard corner/4-finger toggle, 1:1 resizable Glass HUD, 2D Bayesian EN/RU tap correction, CoreML swipe decoding, and 100% offline Unicode injection.</p>
       <p>
@@ -89,6 +89,17 @@
         <img src="https://img.shields.io/badge/CoreML-412991?style=flat-square" />
       </p>
       <p><code>v1.0.1 Latest</code> • <a href="https://github.com/zevatov/M-tovik/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/M-tovik">Repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zevatov/RetroTAS">RetroTAS — AI Glitch Hunter &amp; TAS MCP</a></h3>
+      <p><b>Local MCP server &amp; CLI for speedrunners, TAS creators, and 6502 reverse-engineering.</b> Connects coding agents to live NES/C emulators for all-bank disassembly, <code>$4016</code> taint analysis, closed-loop <code>.fm2</code> AutoPILOT, and <code>10/10</code> cold-verified skips.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python_3.13-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/MCP_30_Tools-8B5CF6?style=flat-square" />
+        <img src="https://img.shields.io/badge/6502_Disasm-0EA5E9?style=flat-square" />
+        <img src="https://img.shields.io/badge/10%2F10_Cold_Proof-22C55E?style=flat-square" />
+      </p>
+      <p><code>v0.4.0 Latest</code> • <a href="https://github.com/zevatov/RetroTAS/releases/latest">Release Notes</a> • <a href="https://github.com/zevatov/RetroTAS">Repository →</a></p>
     </td>
   </tr>
 </table>
@@ -118,7 +129,7 @@
 Systems & ML       │ Rust • Python • PyTorch • Hugging Face • Whisper • Metal GPU Shaders • Zstd
 Apple Platforms    │ Swift 6 • SwiftUI • AppKit • Combine • MetalKit • XcodeGen
 Web & Backend      │ Next.js • FastAPI • Fastify • Supabase • PostgreSQL • Docker
-Architecture       │ Content-Defined Chunking • Async Streaming • Low-Latency Client Systems
+Architecture       │ Content-Defined Chunking • Async Streaming • MCP Servers • 6502 Reverse Engineering
 ```
 
 ---
