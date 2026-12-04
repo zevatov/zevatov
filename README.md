@@ -22,7 +22,7 @@
 - **AI Engineering Student** at **ITMO University** (Saint-Petersburg).
 - **Systems & ML Infrastructure**: High-performance data pipelines, low-latency streaming formats, content-defined chunking (CDC), and GPU acceleration.
 - **Native macOS Tooling**: Developing fast, battery-efficient, zero-Electron utilities in pure Swift & SwiftUI with Apple Silicon Metal acceleration.
-- Creator of **[NRA (Neural Ready Archive)](https://github.com/zevatov/NRA)** — modern binary data format for AI training & cloud streaming.
+- Creator of **[NRA (Neural Ready Archive)](https://github.com/zevatov/NRA)** *(Archived R&D Postmortem)* — Rust/PyO3 ML archive prototype & empirical study of solid-archive cloud streaming trade-offs.
 
 ---
 
@@ -31,15 +31,15 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/zevatov/NRA">NRA — Neural Ready Archive</a></h3>
-      <p><b>The 21st Century Data Format for AI.</b> Content-Defined Chunking (CDC) deduplication, Zero-Download cloud streaming via HTTP Range, and <i>O(1)</i> random access. Built from scratch in Rust.</p>
+      <h3><a href="https://github.com/zevatov/NRA">NRA — Neural Ready Archive</a> <code>[Archived]</code></h3>
+      <p><b>R&amp;D Prototype &amp; Systems Postmortem (EOL Dec 2026).</b> Rust/PyO3 ML archive format (FastCDC, Zstd, AES-256-GCM, HTTP Range) with a 177-finding security audit and empirical postmortem on solid-block over-fetch vs Lance v2 &amp; HF Xet.</p>
       <p>
+        <img src="https://img.shields.io/badge/Status-Archived%20%2F%20EOL-red?style=flat-square" />
         <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
         <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-        <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
         <img src="https://img.shields.io/badge/Zstandard-00599C?style=flat-square" />
       </p>
-      <p><code>pip install nra</code> • <a href="https://pypi.org/project/nra/">PyPI Package</a> • <a href="https://github.com/zevatov/NRA">Repository →</a></p>
+      <p><code>Archived Case Study</code> • <a href="https://github.com/zevatov/NRA#readme">Postmortem →</a> • <a href="https://github.com/zevatov/NRA">Repository →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/SingAR">SingAR — Voice Dictation & Vibe Coding</a></h3>
