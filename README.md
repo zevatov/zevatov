@@ -50,7 +50,7 @@
         <img src="https://img.shields.io/badge/Metal_Shaders-0078D7?style=flat-square" />
         <img src="https://img.shields.io/badge/OpenAI_Whisper-412991?style=flat-square&logo=openai&logoColor=white" />
       </p>
-      <p><code>v2.4.1 Latest</code> • <a href="https://github.com/zevatov/SingAR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/SingAR">Repository →</a></p>
+      <p><code>v2.5.0 Latest</code> • <a href="https://github.com/zevatov/SingAR/releases">Download DMG</a> • <a href="https://github.com/zevatov/SingAR">Repository →</a></p>
     </td>
   </tr>
   <tr>
@@ -63,7 +63,7 @@
         <img src="https://img.shields.io/badge/macOS_15%2B-000000?style=flat-square&logo=apple&logoColor=white" />
         <img src="https://img.shields.io/badge/AppKit-5856D6?style=flat-square&logo=apple&logoColor=white" />
       </p>
-      <p><code>v1.4.0 Latest</code> • <a href="https://github.com/zevatov/ReTypeR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/ReTypeR">Repository →</a></p>
+      <p><code>v1.4.1 Latest</code> • <a href="https://github.com/zevatov/ReTypeR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/ReTypeR">Repository →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/DuckMD">DuckMD — Ultra-Fast Markdown Workspace</a></h3>
@@ -88,18 +88,18 @@
         <img src="https://img.shields.io/badge/120Hz_Multitouch-22C55E?style=flat-square" />
         <img src="https://img.shields.io/badge/CoreML-412991?style=flat-square" />
       </p>
-      <p><code>v1.0.1 Latest</code> • <a href="https://github.com/zevatov/M-tovik/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/M-tovik">Repository →</a></p>
+      <p><code>v1.0.3 Latest</code> • <a href="https://github.com/zevatov/M-tovik/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/M-tovik">Repository →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/RetroTAS">RetroTAS — AI Glitch Hunter &amp; TAS MCP</a></h3>
-      <p><b>Local MCP server &amp; CLI for speedrunners, TAS creators, and 6502 reverse-engineering.</b> Connects coding agents to live NES/C emulators for all-bank disassembly, <code>$4016</code> taint analysis, closed-loop <code>.fm2</code> AutoPILOT, and <code>10/10</code> cold-verified skips.</p>
+      <p><b>Local MCP server &amp; CLI for speedrunners, TAS creators, and 6502 reverse-engineering.</b> Connects coding agents to in-process <code>quickerNES</code> (<code>&gt;250k emu-fps</code>) &amp; headless <code>Mesen 2.1.1</code> for multi-bank disassembly, <code>CIRAM</code>-gated <code>Go-Explore</code>, multi-frame Concolic Z3, closed-loop <code>AutoPILOT</code>/<code>AutoResearch</code>, PNG reports, and <code>10/10</code> cold proofs.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python_3.13-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/MCP_30_Tools-8B5CF6?style=flat-square" />
-        <img src="https://img.shields.io/badge/6502_Disasm-0EA5E9?style=flat-square" />
+        <img src="https://img.shields.io/badge/Python_3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/MCP_34_Tools-8B5CF6?style=flat-square" />
+        <img src="https://img.shields.io/badge/6502_%2B_Z3_v2.5-0EA5E9?style=flat-square" />
         <img src="https://img.shields.io/badge/10%2F10_Cold_Proof-22C55E?style=flat-square" />
       </p>
-      <p><code>v0.4.0 Latest</code> • <a href="https://github.com/zevatov/RetroTAS/releases/latest">Release Notes</a> • <a href="https://github.com/zevatov/RetroTAS">Repository →</a></p>
+      <p><code>v0.9.0 Latest</code> • <a href="https://github.com/zevatov/RetroTAS/releases/latest">Release Notes</a> • <a href="https://github.com/zevatov/RetroTAS">Repository →</a></p>
     </td>
   </tr>
 </table>
@@ -126,10 +126,10 @@
 ### Tech Stack & Tooling
 
 ```ascii
-Systems & ML       │ Rust • Python • PyTorch • Hugging Face • Whisper • Metal GPU Shaders • Zstd
+Systems & ML       │ Rust • Python • C++20 • PyTorch • Z3 • Hugging Face • Whisper • Metal GPU Shaders • Zstd
 Apple Platforms    │ Swift 6 • SwiftUI • AppKit • Combine • MetalKit • XcodeGen
 Web & Backend      │ Next.js • FastAPI • Fastify • Supabase • PostgreSQL • Docker
-Architecture       │ Content-Defined Chunking • Async Streaming • MCP Servers • 6502 Reverse Engineering
+Architecture       │ Content-Defined Chunking • Async Streaming • MCP Servers (34 Tools) • 6502 Reverse Engineering
 ```
 
 ---
