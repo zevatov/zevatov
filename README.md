@@ -63,7 +63,7 @@
         <img src="https://img.shields.io/badge/macOS_15%2B-000000?style=flat-square&logo=apple&logoColor=white" />
         <img src="https://img.shields.io/badge/AppKit-5856D6?style=flat-square&logo=apple&logoColor=white" />
       </p>
-      <p><code>v1.4.1 Latest</code> • <a href="https://github.com/zevatov/ReTypeR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/ReTypeR">Repository →</a></p>
+      <p><code>v1.4.2 Latest</code> • <a href="https://github.com/zevatov/ReTypeR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/ReTypeR">Repository →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/DuckMD">DuckMD — Ultra-Fast Markdown Workspace</a></h3>
