@@ -50,7 +50,7 @@
         <img src="https://img.shields.io/badge/Metal_Shaders-0078D7?style=flat-square" />
         <img src="https://img.shields.io/badge/OpenAI_Whisper-412991?style=flat-square&logo=openai&logoColor=white" />
       </p>
-      <p><code>v2.5.0 Latest</code> • <a href="https://github.com/zevatov/SingAR/releases">Download DMG</a> • <a href="https://github.com/zevatov/SingAR">Repository →</a></p>
+      <p><code>v2.5.2 Latest</code> • <a href="https://github.com/zevatov/SingAR/releases">Download DMG</a> • <a href="https://github.com/zevatov/SingAR">Repository →</a></p>
     </td>
   </tr>
   <tr>
