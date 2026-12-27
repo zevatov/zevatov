@@ -43,14 +43,14 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/SingAR">SingAR — Voice Dictation & Vibe Coding</a></h3>
-      <p><b>Instant local voice-to-text agent for developers.</b> Autonomous Whisper inference on Metal GPU (Apple Silicon) with 1ms clipboard injection into Cursor, VS Code, and Terminal.</p>
+      <p><b>Instant local voice-to-text agent for developers.</b> Autonomous Whisper + Silero VAD v6.2 on Metal GPU (Apple Silicon), tiered WAV/M4A history with 1-click re-transcription, and 1ms injection into Cursor, VS Code, and Terminal.</p>
       <p>
         <img src="https://img.shields.io/badge/Swift_6-F05138?style=flat-square&logo=swift&logoColor=white" />
         <img src="https://img.shields.io/badge/Apple_Silicon-000000?style=flat-square&logo=apple&logoColor=white" />
         <img src="https://img.shields.io/badge/Metal_Shaders-0078D7?style=flat-square" />
         <img src="https://img.shields.io/badge/OpenAI_Whisper-412991?style=flat-square&logo=openai&logoColor=white" />
       </p>
-      <p><code>v2.5.2 Latest</code> • <a href="https://github.com/zevatov/SingAR/releases">Download DMG</a> • <a href="https://github.com/zevatov/SingAR">Repository →</a></p>
+      <p><code>v2.6.0 Latest</code> • <a href="https://github.com/zevatov/SingAR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/SingAR">Repository →</a></p>
     </td>
   </tr>
   <tr>
@@ -63,7 +63,7 @@
         <img src="https://img.shields.io/badge/macOS_15%2B-000000?style=flat-square&logo=apple&logoColor=white" />
         <img src="https://img.shields.io/badge/AppKit-5856D6?style=flat-square&logo=apple&logoColor=white" />
       </p>
-      <p><code>v1.4.2 Latest</code> • <a href="https://github.com/zevatov/ReTypeR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/ReTypeR">Repository →</a></p>
+      <p><code>v1.4.3 Latest</code> • <a href="https://github.com/zevatov/ReTypeR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/ReTypeR">Repository →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/DuckMD">DuckMD — Ultra-Fast Markdown Workspace</a></h3>
