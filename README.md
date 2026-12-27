@@ -84,11 +84,11 @@
       <p>
         <img src="https://img.shields.io/badge/Swift_5.9-F05138?style=flat-square&logo=swift&logoColor=white" />
         <img src="https://img.shields.io/badge/Apple_Silicon-000000?style=flat-square&logo=apple&logoColor=white" />
-        <img src="https://img.shields.io/badge/macOS_Sequoia-000000?style=flat-square&logo=apple&logoColor=white" />
+        <img src="https://img.shields.io/badge/macOS_15%E2%80%9327.3-000000?style=flat-square&logo=apple&logoColor=white" />
         <img src="https://img.shields.io/badge/120Hz_Multitouch-22C55E?style=flat-square" />
         <img src="https://img.shields.io/badge/CoreML-412991?style=flat-square" />
       </p>
-      <p><code>v1.0.3 Latest</code> • <a href="https://github.com/zevatov/M-tovik/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/M-tovik">Repository →</a></p>
+      <p><code>v1.1.0 Latest</code> • <a href="https://github.com/zevatov/M-tovik/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/M-tovik">Repository →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/RetroTAS">RetroTAS — AI Glitch Hunter &amp; TAS MCP</a></h3>
