@@ -31,6 +31,17 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/zevatov/RayLens">RayLens — 3D WebGL Viewer &amp; Visual QA MCP App</a></h3>
+      <p><b>Local-first Three.js WebGL2 3D viewer &amp; live review bridge for Google Antigravity, Claude Desktop, and Cursor (SEP-1865).</b> Inspect <code>.glb</code>/<code>.fbx</code>/<code>.obj</code>/<code>.stl</code> before import, unpack Unity <code>MaskMap</code> &amp; <code>.mat</code> GUIDs, stream live disk edits with preserved camera, drop BVH 3D sphere pins with exact UV <code>(px, py)</code> passports, and verify <code>BEFORE | AFTER</code>. Native <a href="https://github.com/RMvdesi/obsidian-prism">Obsidian Prism</a> sync.</p>
+      <p>
+        <img src="assets/badges/raylens-threejs.svg" alt="Three.js / WebGL2" />
+        <img src="assets/badges/raylens-mcp.svg" alt="MCP Apps SEP-1865" />
+        <img src="assets/badges/raylens-ts.svg" alt="TypeScript" />
+        <img src="assets/badges/raylens-csp.svg" alt="1.35 MiB CSP-Strict" />
+      </p>
+      <p><code>v0.2.0 Latest</code> • <a href="https://github.com/zevatov/RayLens/releases/latest">Release Notes</a> • <a href="https://github.com/zevatov/RayLens">Repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/unity-grab">UnityGrab — Visual 3D &amp; UI Pinning for AI Agents</a></h3>
       <p><b>React Grab + Agentation for Unity 2022.3 &amp; Unity 6 (UPM).</b> Click any 3D mesh, non-readable UV pixel, or uGUI element in Play Mode or Scene View for <code>&lt;5ms</code> async saves, <code>Move A → B</code> deltas, 4-corner Area Boxes, lazy auto-sessions, 8 MCP commands, and closed-loop <code>BEFORE | AFTER</code> camera verification.</p>
       <p>
@@ -41,6 +52,8 @@
       </p>
       <p><code>v0.1.0 Latest</code> • <a href="https://github.com/zevatov/unity-grab/releases/latest">Release Notes</a> • <a href="https://github.com/zevatov/unity-grab">Repository →</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/SingAR">SingAR — Voice Dictation & Vibe Coding</a></h3>
       <p><b>Instant local voice-to-text agent for developers.</b> Autonomous Whisper + Silero VAD v6.2 on Metal GPU (Apple Silicon), tiered WAV/M4A history with 1-click re-transcription, and 1ms injection into Cursor, VS Code, and Terminal.</p>
@@ -52,8 +65,6 @@
       </p>
       <p><code>v2.6.0 Latest</code> • <a href="https://github.com/zevatov/SingAR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/SingAR">Repository →</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/ReTypeR">ReTypeR — Smart Layout Auto-Switcher</a></h3>
       <p><b>Native macOS menu bar utility for smart keyboard layout conversion.</b> Offline QWERTY ↔ ЙЦУКЕН correction via 104k+ RU/EN frequency dictionaries, char-bigram &amp; phonotactic scoring, and race-free Accessibility injection.</p>
@@ -65,6 +76,8 @@
       </p>
       <p><code>v1.4.3 Latest</code> • <a href="https://github.com/zevatov/ReTypeR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/ReTypeR">Repository →</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/DuckMD">DuckMD — Ultra-Fast Markdown Workspace</a></h3>
       <p><b>Native macOS Markdown reader & editor in Apple Notes aesthetics.</b> Sub-second cold start with zero Electron overhead, synchronous split preview, and multi-format document export.</p>
@@ -76,8 +89,6 @@
       </p>
       <p><code>v0.6.18 Latest</code> • <a href="https://github.com/zevatov/DuckMD/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/DuckMD">Repository →</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/M-tovik">M-tovik — Silent Trackpad Virtual Keyboard</a></h3>
       <p><b>Native macOS menu bar utility turning the MacBook Trackpad or Magic Trackpad into a silent virtual keyboard & Split-Zone mouse.</b> Zero-keyboard corner/4-finger toggle, 1:1 resizable Glass HUD, 2D Bayesian EN/RU tap correction, CoreML swipe decoding, and 100% offline Unicode injection.</p>
@@ -90,6 +101,8 @@
       </p>
       <p><code>v1.1.0 Latest</code> • <a href="https://github.com/zevatov/M-tovik/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/M-tovik">Repository →</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/RetroTAS">RetroTAS — AI Glitch Hunter &amp; TAS MCP</a></h3>
       <p><b>Local MCP server &amp; CLI for speedrunners, TAS creators, and 6502 reverse-engineering.</b> Connects coding agents to in-process <code>quickerNES</code> (<code>&gt;250k emu-fps</code>) &amp; headless <code>Mesen 2.1.1</code> for multi-bank disassembly, <code>CIRAM</code>-gated <code>Go-Explore</code>, multi-frame Concolic Z3, closed-loop <code>AutoPILOT</code>/<code>AutoResearch</code>, PNG reports, and <code>10/10</code> cold proofs.</p>
@@ -101,9 +114,7 @@
       </p>
       <p><code>v0.9.0 Latest</code> • <a href="https://github.com/zevatov/RetroTAS/releases/latest">Release Notes</a> • <a href="https://github.com/zevatov/RetroTAS">Repository →</a></p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/NRA">NRA — Neural Ready Archive</a> <code>[Archived]</code></h3>
       <p><b>R&amp;D Prototype &amp; Systems Postmortem (EOL Dec 2026).</b> Rust/PyO3 ML archive format (FastCDC, Zstd, AES-256-GCM, HTTP Range) with a 177-finding security audit and empirical postmortem on solid-block over-fetch vs Lance v2 &amp; HF Xet.</p>
       <p>
@@ -141,8 +152,8 @@
 ```ascii
 Systems & ML       │ Rust • Python • C++20 • C# / Unity 6 • PyTorch • Z3 • Hugging Face • Whisper • Metal GPU Shaders • Zstd
 Apple Platforms    │ Swift 6 • SwiftUI • AppKit • Combine • MetalKit • XcodeGen
-Web & Backend      │ Next.js • FastAPI • Fastify • Supabase • PostgreSQL • Docker
-Architecture       │ Content-Defined Chunking • Async Streaming • MCP Servers (34 Tools) • 6502 Reverse Engineering
+Web & Backend      │ TypeScript • Three.js / WebGL2 • Next.js • FastAPI • Fastify • Supabase • PostgreSQL • Docker
+Architecture       │ Content-Defined Chunking • Async Streaming • MCP Servers & Apps (SEP-1865) • 6502 Reverse Engineering
 ```
 
 ---
