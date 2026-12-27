@@ -34,10 +34,10 @@
       <h3><a href="https://github.com/zevatov/unity-grab">UnityGrab — Visual 3D &amp; UI Pinning for AI Agents</a></h3>
       <p><b>React Grab + Agentation for Unity 2022.3 &amp; Unity 6 (UPM).</b> Click any 3D mesh, non-readable UV pixel, or uGUI element in Play Mode or Scene View for <code>&lt;5ms</code> async saves, <code>Move A → B</code> deltas, 4-corner Area Boxes, lazy auto-sessions, 8 MCP commands, and closed-loop <code>BEFORE | AFTER</code> camera verification.</p>
       <p>
-        <img src="https://img.shields.io/badge/C%23_%2F_Unity_6-000000?style=flat-square&logo=unity&logoColor=white" />
-        <img src="https://img.shields.io/badge/UPM_Package-0EA5E9?style=flat-square" />
-        <img src="https://img.shields.io/badge/MCP_%2B_Skills-8B5CF6?style=flat-square" />
-        <img src="https://img.shields.io/badge/0B_Release_Build-22C55E?style=flat-square" />
+        <img src="assets/badges/unitygrab-unity.svg" alt="C# / Unity 6" />
+        <img src="assets/badges/unitygrab-upm.svg" alt="UPM Package" />
+        <img src="assets/badges/unitygrab-mcp.svg" alt="MCP + Skills" />
+        <img src="assets/badges/unitygrab-release.svg" alt="0B Release Build" />
       </p>
       <p><code>v0.1.0 Latest</code> • <a href="https://github.com/zevatov/unity-grab/releases/latest">Release Notes</a> • <a href="https://github.com/zevatov/unity-grab">Repository →</a></p>
     </td>
