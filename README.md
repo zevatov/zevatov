@@ -7,7 +7,6 @@
 <br/>
 
 [![Telegram Channel](https://img.shields.io/badge/Telegram-@vostr__dev-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vostr_dev)
-[![PyPI](https://img.shields.io/badge/PyPI-NRA%20Package-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/nra/)
 [![ITMO University](https://img.shields.io/badge/University-ITMO-EC1C24?style=for-the-badge)](https://itmo.ru)
 [![Location](https://img.shields.io/badge/Location-Saint--Petersburg-blue?style=for-the-badge)](#)
 
