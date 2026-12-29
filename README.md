@@ -55,14 +55,14 @@
   <tr>
     <td colspan="2" valign="top">
       <h3><a href="https://github.com/zevatov/unity-cull">UnityCull — Context Culling for Unity MCP &amp; Antigravity Plugin</a></h3>
-      <p><b>Zero-dependency cross-platform Stdio MCP Compacting Proxy &amp; native Google Antigravity <code>PreToolUse</code> plugin (Windows / macOS / Linux).</b> Culls repetitive Unity warnings, bridge stack traces, and multi-MB <code>scan_paths</code> / <code>scan_all</code> <code>issues[]</code> dumps (<code>49.4 MB → 5.3 MB</code>, <b><code>-89.2%</code></b>; peak <code>-99.8%</code>, <code>p50 = 0.23 ms</code>) while preserving <b>100%</b> of unique errors, 12-frame stacks, <code>compile.errors</code>, screenshots, and <code>mutation.output</code> verbatim. Verified by 41 tests + 637-file zero-loss corpus stress test.</p>
+      <p><b>Zero-dependency cross-platform Stdio MCP Compacting Proxy &amp; native Google Antigravity <code>PreToolUse</code> plugin (Windows / macOS / Linux).</b> Culls repetitive Unity warnings, bridge stack traces, and multi-MB <code>scan_paths</code> / <code>scan_all</code> <code>issues[]</code> dumps (<code>49.4 MB → 5.3 MB</code>, <b><code>-89.2%</code></b>; peak <code>-99.8%</code>, <code>p50 = 0.23 ms</code>) while preserving <b>100%</b> of unique errors, 12-frame stacks, <code>compile.errors</code>, screenshots, and <code>mutation.output</code> verbatim. Verified by 42 tests (including cross-platform shell-level fail-open) + 637-file zero-loss corpus stress test.</p>
       <p>
         <img src="assets/badges/unitycull-node.svg" alt="Node.js >=18" />
         <img src="assets/badges/unitycull-mcp.svg" alt="MCP Proxy + Hook" />
         <img src="assets/badges/unitycull-deps.svg" alt="0 Dependencies" />
         <img src="assets/badges/unitycull-savings.svg" alt="-89.2% Payload" />
       </p>
-      <p><code>v0.1.3 Latest</code> • <a href="https://github.com/zevatov/unity-cull/releases/latest">Release Notes</a> • <a href="https://github.com/zevatov/unity-cull">Repository →</a></p>
+      <p><code>v0.1.4 Latest</code> • <a href="https://github.com/zevatov/unity-cull/releases/latest">Release Notes</a> • <a href="https://github.com/zevatov/unity-cull">Repository →</a></p>
     </td>
   </tr>
   <tr>
