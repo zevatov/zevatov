@@ -62,7 +62,7 @@
         <img src="assets/badges/unitycull-deps.svg" alt="0 Dependencies" />
         <img src="assets/badges/unitycull-savings.svg" alt="-89.2% Payload" />
       </p>
-      <p><code>v0.1.1 Latest</code> • <a href="https://github.com/zevatov/unity-cull/releases/latest">Release Notes</a> • <a href="https://github.com/zevatov/unity-cull">Repository →</a></p>
+      <p><code>v0.1.2 Latest</code> • <a href="https://github.com/zevatov/unity-cull/releases/latest">Release Notes</a> • <a href="https://github.com/zevatov/unity-cull">Repository →</a></p>
     </td>
   </tr>
   <tr>
