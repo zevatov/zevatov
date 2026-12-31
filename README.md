@@ -69,15 +69,15 @@ I design AI products, agent harnesses, and cross-platform utilities using a disc
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/zevatov/SingAR">SingAR — Voice Dictation &amp; Vibe Coding</a></h3>
-      <p><b>Instant local voice-to-text agent for developers.</b> Orphan-safe warm Whisper + Silero VAD v6.2 on Metal GPU (Apple Silicon), tiered WAV/M4A history with 1-click re-transcription, 1ms injection into Cursor/VS Code/Terminal, and 257 unit tests.</p>
+      <h3><a href="https://github.com/zevatov/SingAR">SingAR — Voice Dictation & Vibe Coding</a></h3>
+      <p><b>Instant local voice-to-text agent for developers.</b> Autonomous Whisper + Silero VAD v6.2 on Metal GPU (Apple Silicon), tiered WAV/M4A history with 1-click re-transcription, and 1ms injection into Cursor, VS Code, and Terminal.</p>
       <p>
         <img src="https://img.shields.io/badge/Swift_6-F05138?style=flat-square&logo=swift&logoColor=white" />
         <img src="https://img.shields.io/badge/Apple_Silicon-000000?style=flat-square&logo=apple&logoColor=white" />
         <img src="https://img.shields.io/badge/Metal_Shaders-0078D7?style=flat-square" />
         <img src="https://img.shields.io/badge/OpenAI_Whisper-412991?style=flat-square&logo=openai&logoColor=white" />
       </p>
-      <p><code>v2.6.1 Latest</code> • <a href="https://github.com/zevatov/SingAR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/SingAR">Repository →</a></p>
+      <p><code>v2.6.0 Latest</code> • <a href="https://github.com/zevatov/SingAR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/SingAR">Repository →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/ReTypeR">ReTypeR — Smart Layout Auto-Switcher</a></h3>
@@ -144,7 +144,11 @@ I design AI products, agent harnesses, and cross-platform utilities using a disc
 
 ---
 
-### Open Source Contributions & Hackathons
+### Open Source Forks, Contributions & Hackathons
+
+- **[zevatov/Shhifter](https://github.com/zevatov/Shhifter)** (`v1.0.2` • [Release Notes](https://github.com/zevatov/Shhifter/releases/tag/v1.0.2) • Minimal HUD-free fork of [nemoyworks/Shhifter](https://github.com/nemoyworks/Shhifter))
+  - **Scope:** Native macOS 26+ Liquid Glass per-app volume mixer & output switcher built on CoreAudio Process Taps (`Swift 6.2`, `SwiftUI`, `Accelerate`) — stripped of custom Volume HUD and `CGEventTap` hooks (zero Accessibility permission).
+  - **CoreAudio Energy & Sleep Optimization (`v1.0.2`):** Eliminated the upstream `v1.0.1` idle CPU & sleep-assertion leak (**`12.48% → ~0%`** idle `coreaudiod` CPU, **0** lingering `PreventUserIdleSystemSleep` assertions) via a 6s idle tap teardown grace timer, `willSleep`/`didWake` lifecycle, event-driven CoreAudio HAL listeners (`kAudioProcessPropertyIsRunning` + `kAudioDevicePropertyDeviceIsRunningSomewhere`, 0 ms resume) with 3-tier adaptive polling (`1.5s / 3.0s / 8.0s`), lazy icon caching with zero offscreen UI redraws (`LiquidMixer` `0.0%` idle CPU), and Accelerate `vDSP_vsmul` SIMD scaling.
 
 - **[MAX Hackathon 2026: Team ZVERY — «Бизнес-навигатор»](https://github.com/neinmice/maxhackathon)** ([PR #1](https://github.com/neinmice/maxhackathon/pull/1) — Merged, +27k lines)
   - **Role:** Product Owner & Systems Lead (Product Scope, Architecture, UX/UI Direction, Acceptance).
