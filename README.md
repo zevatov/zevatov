@@ -88,7 +88,7 @@ I design AI products, agent harnesses, and cross-platform utilities using a disc
         <img src="https://img.shields.io/badge/macOS_15%2B-000000?style=flat-square&logo=apple&logoColor=white" />
         <img src="https://img.shields.io/badge/AppKit-5856D6?style=flat-square&logo=apple&logoColor=white" />
       </p>
-      <p><code>v1.4.3 Latest</code> • <a href="https://github.com/zevatov/ReTypeR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/ReTypeR">Repository →</a></p>
+      <p><code>v1.4.5 Latest</code> • <a href="https://github.com/zevatov/ReTypeR/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/ReTypeR">Repository →</a></p>
     </td>
   </tr>
   <tr>
