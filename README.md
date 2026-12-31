@@ -7,8 +7,8 @@
 <br/>
 
 [![Telegram Channel](https://img.shields.io/badge/Telegram-@vostr__dev-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vostr_dev)
-[![ITMO University](https://img.shields.io/badge/University-ITMO-EC1C24?style=for-the-badge)](https://itmo.ru)
-[![Location](https://img.shields.io/badge/Location-Saint--Petersburg-blue?style=for-the-badge)](#)
+[![ITMO University](https://img.shields.io/badge/University-ITMO_AI-EC1C24?style=for-the-badge)](https://itmo.ru)
+[![Location](https://img.shields.io/badge/SPb_%7C_Moscow_%7C_Remote-1F6FEB?style=for-the-badge)](#connect-with-me)
 
 <br/>
 
@@ -16,12 +16,14 @@
 
 ---
 
-### About Me
+### How I Build
 
-- **AI Engineering Student** at **ITMO University** (Saint-Petersburg).
-- **Systems & ML Infrastructure**: High-performance data pipelines, low-latency streaming formats, content-defined chunking (CDC), and GPU acceleration.
-- **Native macOS Tooling**: Developing fast, battery-efficient, zero-Electron utilities in pure Swift & SwiftUI with Apple Silicon Metal acceleration.
-- Creator of **[NRA (Neural Ready Archive)](https://github.com/zevatov/NRA)** *(Archived R&D Postmortem)* — Rust/PyO3 ML archive prototype & empirical study of solid-archive cloud streaming trade-offs.
+I design AI products, agent harnesses, and cross-platform utilities using a disciplined **AI-assisted engineering workflow**:
+
+- **My direct ownership:** problem discovery, specs & roadmaps, system architecture, model/provider evaluation & API routing, UX/UI direction, multi-agent orchestration (MCP, Obsidian source of truth, context governance), QA/verification, and release acceptance.
+- **Implementation model:** code across these repositories is produced via coding agents (**Codex**, **Antigravity**, **Claude Code**, **VS Code** multi-role pipelines) under my architectural boundaries, automated CI/test gates, and manual edge-case verification — not solo manual coding across six languages.
+- **Focus areas:** **Context Engineering** (eliminating token bloat before it reaches the LLM), **Closed-Loop Visual Verification** (`BEFORE | AFTER` feedback for 3D/UI agents), **Deterministic Proofs**, and **Local-First Tooling**.
+- **Open to:** AI Implementation / Automation, AI Solutions & Integration, Agentic Tooling, and Junior AI Product/Systems roles *(Saint-Petersburg, Moscow, remote, or relocation)*.
 
 ---
 
@@ -159,13 +161,15 @@
 
 ---
 
-### Tech Stack & Tooling
+### Ownership & Technical Scope
 
-```ascii
-Systems & ML       │ Rust • Python • C++20 • C# / Unity 6 • PyTorch • Z3 • Hugging Face • Whisper • Metal GPU Shaders • Zstd
-Apple Platforms    │ Swift 6 • SwiftUI • AppKit • Combine • MetalKit • XcodeGen
-Web & Backend      │ TypeScript • Three.js / WebGL2 • Next.js • FastAPI • Fastify • Supabase • PostgreSQL • Docker
-Architecture       │ Content-Defined Chunking • Async Streaming • MCP Servers & Apps (SEP-1865) • 6502 Reverse Engineering
+```text
+Direct Ownership        │ Product Discovery • Specs & Roadmaps • System Architecture • Model/Provider Routing
+                        │ Multi-Agent Orchestration (MCP, Obsidian, Handoffs) • Context Engineering • QA & Release Gates
+AI & Media Tooling      │ OpenAI / Anthropic / Gemini / DeepSeek / OpenRouter / FAL • Flux • Whisper • Silero VAD • FFmpeg • Hugging Face
+QA & Operations         │ Git / GitHub Actions CI • Docker / Compose • Playwright • pytest • Visual & Acceptance QA • Basic Python
+Project Stacks Directed │ TypeScript / Three.js / React / Next.js • Python / FastAPI • C# / Unity 6 (UPM) • Swift / SwiftUI / AppKit • Rust / PyO3 • Go
+(AI-Assisted Delivery)  │
 ```
 
 ---
