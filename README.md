@@ -31,14 +31,14 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/RayLens">RayLens — 3D WebGL Viewer &amp; Visual QA MCP App</a></h3>
-      <p><b>Local-first Three.js WebGL2 3D viewer &amp; live review bridge for Google Antigravity, Claude Desktop, and Cursor (SEP-1865).</b> Inspect <code>.glb</code>/<code>.fbx</code>/<code>.obj</code>/<code>.stl</code> before import, unpack Unity <code>MaskMap</code> &amp; <code>.mat</code> GUIDs, stream live disk edits with preserved camera, drop BVH 3D sphere pins with exact UV <code>(px, py)</code> passports, and verify <code>BEFORE | AFTER</code>. Native <a href="https://github.com/RMvdesi/obsidian-prism">Obsidian Prism</a> sync.</p>
+      <p><b>Local-first Three.js WebGL2 3D viewer &amp; live review bridge for Google Antigravity, Claude Desktop, and Cursor (SEP-1865).</b> Side-panel, inline chat preview &amp; native custom 3D file viewer for <code>.glb</code>/<code>.fbx</code>/<code>.obj</code>/<code>.stl</code>: unpack Unity <code>MaskMap</code> &amp; <code>.mat</code> GUIDs, stream pre-mesh &amp; Blender stages live, auto-hide physics colliders, drop BVH 3D sphere pins with exact UV <code>(px, py)</code> passports, and verify <code>BEFORE | AFTER</code>. Native <a href="https://github.com/RMvdesi/obsidian-prism">Obsidian Prism</a> sync.</p>
       <p>
         <img src="assets/badges/raylens-threejs.svg" alt="Three.js / WebGL2" />
         <img src="assets/badges/raylens-mcp.svg" alt="MCP Apps SEP-1865" />
         <img src="assets/badges/raylens-ts.svg" alt="TypeScript" />
         <img src="assets/badges/raylens-csp.svg" alt="1.35 MiB CSP-Strict" />
       </p>
-      <p><code>v0.2.0 Latest</code> • <a href="https://github.com/zevatov/RayLens/releases/latest">Release Notes</a> • <a href="https://github.com/zevatov/RayLens">Repository →</a></p>
+      <p><code>v0.3.1 Latest</code> • <a href="https://github.com/zevatov/RayLens/releases/latest">Release Notes</a> • <a href="https://github.com/zevatov/RayLens">Repository →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/unity-grab">UnityGrab — Visual 3D &amp; UI Pinning for AI Agents</a></h3>
