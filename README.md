@@ -117,6 +117,19 @@ I design AI products, agent harnesses, and cross-platform utilities using a disc
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/zevatov/PlayYa">PlayYa — Apple Music → Yandex Music «My Vibe» Interceptor</a></h3>
+      <p><b>Ultra-lightweight native macOS utility (<code>LSUIElement</code>, <code>0.0%</code> idle CPU, <code>0</code> TCC permissions, <code>0</code> third-party dependencies).</b> Event-driven <code>NSWorkspace</code> interception stops macOS <code>rcd</code> from launching Apple Music on <code>F8</code> / AirPods / Bluetooth Play and starts Yandex Music «My Vibe» (<code>yandexmusic://play-vibe</code>) with PID deduplication, split warm/cold cooldowns, one-shot CoreAudio check, IOKit cold-start playback confirmation with automatic deeplink retry &amp; deferred focus restoration, optional macOS 26/27 Liquid Glass menu bar popover, and 40 unit tests (Universal <code>arm64 + x86_64</code>).</p>
+      <p>
+        <img src="assets/badges/playya-swift.svg" alt="Swift 6" />
+        <img src="assets/badges/playya-macos.svg" alt="macOS 15–27" />
+        <img src="assets/badges/playya-idle.svg" alt="0.0% Idle CPU" />
+        <img src="assets/badges/playya-perms.svg" alt="0 Permissions" />
+      </p>
+      <p><code>v0.1.3 Latest</code> • <a href="https://github.com/zevatov/PlayYa/releases/latest">Download DMG</a> • <a href="https://github.com/zevatov/PlayYa/discussions">Discussions</a> • <a href="https://github.com/zevatov/PlayYa">Repository →</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/zevatov/RetroTAS">RetroTAS — AI Glitch Hunter &amp; TAS MCP</a></h3>
       <p><b>Local MCP server &amp; CLI for speedrunners, TAS creators, and 6502 reverse-engineering.</b> Connects coding agents to in-process <code>quickerNES</code> (<code>&gt;250k emu-fps</code>) &amp; headless <code>Mesen 2.1.1</code> for multi-bank disassembly, <code>CIRAM</code>-gated <code>Go-Explore</code>, multi-frame Concolic Z3, closed-loop <code>AutoPILOT</code>/<code>AutoResearch</code>, PNG reports, and <code>10/10</code> cold proofs.</p>
